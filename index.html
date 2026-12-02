@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+
+    <header class="app-header">
+      <h1 class="app-title">My To-Do List</h1>
+      <button id="dark-mode-button" class="dark-mode-button" aria-label="Toggle dark mode">🌙</button>
+    </header>
+
+    <!-- Add a new task -->
+    <div class="task-input-area">
+      <input id="task-input" class="task-input" type="text" placeholder="What do you need to do?" autocomplete="off">
+      <button id="add-button" class="add-button">Add task</button>
+    </div>
+
+    <!-- Filter buttons -->
+    <div class="filter-area">
+      <button class="filter-button active" data-filter="all">All</button>
+      <button class="filter-button" data-filter="active">Active</button>
+      <button class="filter-button" data-filter="done">Done</button>
+    </div>
+
+    <!-- The list of tasks (filled in by script.js) -->
+    <ul id="task-list" class="task-list"></ul>
+    <p id="empty-message" class="empty-message">No tasks here. Add one above!</p>
+
+    <!-- Footer: counter and clear button -->
+    <footer class="app-footer">
+      <span id="task-counter" class="task-counter">0 tasks left</span>
+      <button id="clear-done-button" class="clear-done-button">Clear done tasks</button>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
